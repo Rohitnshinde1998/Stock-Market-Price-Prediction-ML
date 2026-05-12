@@ -142,34 +142,56 @@ The project includes:
 
 # ▶️ How to Run this Project?
 
-## Step 1: Clone Repository
+## 🔹 Step 1: Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/Stock-Market-Price-Prediction-ML.git
+git clone https://github.com/Rohitnshinde1998/Stock-Market-Price-Prediction-ML.git
 ```
 
-## Step 2: Install Required Libraries
+---
+
+## 🔹 Step 2: Install Required Libraries
 
 ```bash
-pip install -r requirements.txt
+pip install pandas numpy matplotlib seaborn scikit-learn openpyxl
 ```
 
-## Step 3: Open Jupyter Notebook
+---
+
+## 🔹 Step 3: Download Dataset
+
+📂 Raw Dataset:  
+https://github.com/Rohitnshinde1998/Stock-Market-Price-Prediction-ML/blob/main/Stocks_Row_Data.xlsx
+
+Download the dataset and place it inside the project folder.
+
+---
+
+## 🔹 Step 4: Open Jupyter Notebook
 
 ```bash
 jupyter notebook
 ```
 
-## Step 4: Run the Notebook
+---
 
-Open:
-```text
-stock_analysis.ipynb
-```
+## 🔹 Step 5: Open Project Notebook
 
-Run all cells step by step.
+📘 Project Notebook:  
+https://github.com/Rohitnshinde1998/Stock-Market-Price-Prediction-ML/blob/main/Stock_Market_ML_Project.ipynb
+
+Run all notebook cells step by step.
 
 ---
+
+## 🔹 Step 6: Final Output
+
+The project will:
+- Analyze stock market data
+- Create financial features
+- Train Random Forest Model
+- Predict stock prices
+- Evaluate model performance using MAE and RMSE
 
 # ✅ Result & Conclusion
 
